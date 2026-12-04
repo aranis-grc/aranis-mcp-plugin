@@ -6,6 +6,7 @@
     "name": "Aranis"
   },
   "homepage": "https://aranis.ai",
+  "license": "MIT",
   "keywords": [
     "aranis",
     "mcp",
