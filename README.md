@@ -120,12 +120,20 @@ immediately.
 ## Layout
 
 ```
+LICENSE                            MIT
+THIRD-PARTY-NOTICES.md             third-party components shipped (none)
 .agents/plugins/marketplace.json   the marketplace this repo publishes
 plugins/aranis-mcp/
 ├── .codex-plugin/plugin.json      manifest
 ├── .mcp.json                      the remote server, https://app.aranis.ai/api/mcp
 └── skills/aranis-risk/SKILL.md    how to read what comes back
 ```
+
+## License
+
+MIT — see [LICENSE](./LICENSE). Third-party components, if any, are listed in
+[THIRD-PARTY-NOTICES.md](./THIRD-PARTY-NOTICES.md). Use of Aranis itself is
+governed by your agreement with Aranis.
 
 ## Support
 
